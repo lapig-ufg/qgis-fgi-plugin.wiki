@@ -6,13 +6,8 @@ Welcome to the User Guide for the Global Inspection Tiles Plugin for QGIS. This 
 
 1. [Installation](#installation)
 2. [Getting Started](#getting-started)
-3. [Features](#features)
-   - [Sample Generation for Pastures](#sample-generation-for-pastures)
-   - [Bing Image Support](#bing-image-support)
-   - [Customizable Inspection Settings](#customizable-inspection-settings)
-4. [Troubleshooting](#troubleshooting)
-5. [FAQs](#faqs)
-6. [Contribution & Feedback](#contribution--feedback)
+3. [Troubleshooting](#troubleshooting)
+4. [Contribution & Feedback](#contribution--feedback)
 
 ---
 
