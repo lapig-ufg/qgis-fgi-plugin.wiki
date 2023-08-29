@@ -1,6 +1,6 @@
 # QGIS Fast Grid Inspection (FGI) - User Guide
 
-Welcome to the User Guide for the QGIS Fast Grid Inspection for QGIS. This guide aims to provide you with step-by-step instructions on how to make the most out of this versatile tool.
+Welcome to the User Guide for the FGI for QGIS. This guide aims to provide you with step-by-step instructions on how to make the most out of this versatile tool.
 
 ## Table of Contents
 
@@ -11,9 +11,9 @@ Welcome to the User Guide for the QGIS Fast Grid Inspection for QGIS. This guide
 
 ---
 
-# Installation Guide for Inspection Tiles Plugin in QGIS
+# Installation Guide for FGI Plugin in QGIS
 
-This guide is aimed at helping you install the Inspection Tiles Plugin in QGIS.
+This guide is aimed at helping you install the FGI Plugin in QGIS.
 
 ## Prerequisites
 
@@ -42,7 +42,7 @@ For optimal performance and compatibility, we recommend the following software v
 
 ## Installation Steps
 
-Follow these steps to install the Inspection Tiles Plugin:
+Follow these steps to install the FGI Plugin:
 
 ### Step 1: Open QGIS
 
@@ -55,7 +55,7 @@ In the upper menu, navigate to `Plugins` and then select `Manage and Install Plu
 ### Step 3: Install from ZIP
 
 1. In the "Manage and Install Plugins" window, go to the `Install from ZIP` tab.
-2. Download the Inspection Tiles Plugin ZIP file from [this GitHub link](https://github.com/lapig-ufg/inspection-tiles/releases/download/v3.0.0/inspection-tiles.zip).
+2. Download the FGI Plugin ZIP file from [this GitHub link](https://github.com/lapig-ufg/inspection-tiles/releases/download/v3.0.0/inspection-tiles.zip).
 3. Click on the `...` button next to the "ZIP file" field to browse your computer and locate the downloaded ZIP file.
 4. Select the ZIP file and click the `Open` button.
 5. Now, click on the `Install Plugin` button to start the installation.
@@ -64,11 +64,11 @@ Wait for the installation process to complete. Once done, you should see a messa
 
 ### Step 4: Activate the Plugin
 
-Make sure to activate the Inspection Tiles Plugin by checking its corresponding checkbox in the "Installed" tab of the "Manage and Install Plugins" window.
+Make sure to activate the FGI Plugin by checking its corresponding checkbox in the "Installed" tab of the "Manage and Install Plugins" window.
 
 ### Step 5: Verify Installation
 
-Verify that the Inspection Tiles Plugin has been added to your QGIS plugins and is available for use.
+Verify that the FGI Plugin has been added to your QGIS plugins and is available for use.
 
 ---
 
@@ -76,7 +76,7 @@ Verify that the Inspection Tiles Plugin has been added to your QGIS plugins and 
 
 ### First-Time Setup
 
-The first time you open the Inspection Tiles Plugin, a demo configuration will appear. This demo aims to walk you through the various features of the plugin, showcasing its capabilities and functionalities. Follow the guided steps to familiarize yourself with the plugin's user interface and features.
+The first time you open the FGI Plugin, a demo configuration will appear. This demo aims to walk you through the various features of the plugin, showcasing its capabilities and functionalities. Follow the guided steps to familiarize yourself with the plugin's user interface and features.
 
 ### Understanding the Plugin Environment
 
