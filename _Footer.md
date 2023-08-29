@@ -1,0 +1,1 @@
+![](https://github.com/lapig-ufg/inspection-tiles/blob/main/img/logo-plugin.png)
