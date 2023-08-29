@@ -26,7 +26,7 @@ Before proceeding with the installation, please make sure you have the following
 
 - **QGIS installed on your computer.**  
 
-## Recommended QGIS Version and Software Stack
+## Recommended QGIS Version
 
 For optimal performance and compatibility, we recommend the following software versions:
 
@@ -87,17 +87,95 @@ The first time you open the Inspection Tiles Plugin, a demo configuration will a
 
 After spending some time with the demo, you'll become acquainted with the plugin's operations, workflow, and navigation. This will prepare you for more advanced tasks and features that the plugin offers.
 
+
 ### Creating a New Inspection
 
-Once you're comfortable navigating the plugin and understanding its features, you can begin your work in earnest. To create a new inspection:
+#### Introduction
 
-1. Locate and click the `New` button within the plugin's interface.
-2. Follow the prompted steps to input necessary information and parameters for your new inspection.
-3. Once configured, proceed with your inspection tasks, using the features and tools you've learned during the demo.
-
-By following these steps, you can easily create new inspections and take full advantage of all the plugin's features.
+Creating a new inspection is a straightforward process but involves several crucial steps to ensure you gather the most accurate and useful data. Below is a comprehensive guide that will walk you through each step.
 
 ---
+
+#### Configuration Steps
+
+##### Step 1: Interpret Name
+
+Navigate to the `Config` tab and locate the **Interpret name** field. Enter the name of the person who will be responsible for conducting the inspections. This will be useful for tracking purposes and future reference.
+
+---
+
+##### Step 2: Tiles File (.gpkg)
+
+- **Requirement**: The plugin specifically needs a GeoPackage file (.gpkg) to proceed.
+- **Action**: Click on the `Open` button next to the **Tiles file (.gpkg)** field to browse your computer and select the .gpkg file containing the areas you want to inspect.
+
+---
+
+##### Step 3: Working Directory
+
+- **Action**: Define the working directory where all tiles with inspected pixels will be saved. This allows for easier access and better organization of your inspection data.
+
+---
+
+##### Step 4: Load Config From
+
+- **Options**: You can load the configuration from either a **Local** source or a **URL**.
+- **Action**: Select the appropriate option based on your preference.
+
+##### If "Local" is Selected:
+
+You will need to fill the **Local Config** field with a JSON object like the following:
+
+```json
+{
+    "bing_maps_key": "Your_Bing_Maps_Key_Here",
+    "cell_size": 10,
+    "classes": [
+      {
+            "class": "SEEDED GRASS",
+            "selected": false,
+            "rgba": "255,255,0,77"
+        },
+        {
+            "class": "NATURAL OR SEMI-NATURAL GRASS",
+            "selected": false,
+            "rgba": "255,165,0,77"
+        },
+        {
+            "class": "OTHERS",
+            "selected": true,
+            "rgba": "255,51,0,77"
+        }
+    ]
+}
+```
+#####  Explanation of JSON Fields:
+
+- **bing_maps_key**: As the plugin utilizes Bing services to obtain image dates, you'll need to enter your Bing Maps Key. The demo includes a generic project key, but creating your own is recommended.
+
+- **cell_size**: Defines the size of the "virtual pixels" in meters. For instance, a cell size of 10 will create a grid with 10x10 meter pixels.
+
+- **classes**: An array listing the classes or labels you wish to inspect. 
+    - **class**: The class name to be stored in the final GeoPackage.
+    - **selected**: Controls which class is selected. Only one class can be set to `true`.
+    - **rgba**: Defines the color to represent the class. The last value controls the transparency, which should be configured carefully to ensure effective inspections.
+
+#####  If "URL" is Selected:
+
+- **Action**: Fill in the **Local URL** field with a URL that returns a JSON object similar to the local config JSON.
+
+    - **Note**: This feature allows organizations to standardize inspection configurations, ensuring all interpreters use the same classes by delivering the configuration JSON via a centralized API.
+
+#####  Step 5: Show Import Classification Button
+
+- **Action**: Toggle this config to control the visibility of a button that allows you to import Bing classifications.
+
+---
+
+#####  Final Steps
+
+After completing all the above fields, press the `Init Inspections` button to begin your inspections.
+
 
 ---
 
