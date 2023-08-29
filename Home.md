@@ -16,23 +16,88 @@ Welcome to the User Guide for the Global Inspection Tiles Plugin for QGIS. This 
 
 ---
 
-## Installation
+# Installation Guide for Inspection Tiles Plugin in QGIS
 
-### Prerequisites
+This guide is aimed at helping you install the Inspection Tiles Plugin in QGIS.
 
-- QGIS installed on your computer.
+## Prerequisites
 
-### Steps
+Before proceeding with the installation, please make sure you have the following:
 
-1. Open QGIS.
-2. Go to `Plugins` > `Manage and Install Plugins...`
-3. Search for "Global Inspection Tiles" and click `Install`.
+- **QGIS installed on your computer.**  
+
+## Recommended QGIS Version and Software Stack
+
+For optimal performance and compatibility, we recommend the following software versions:
+
+- QGIS version: 3.28.9-Firenze  
+- QGIS code revision: 66f4d63a  
+- Qt version: 5.15.8  
+- Python version: 3.9.9  
+- GDAL/OGR version: 3.5.2  
+- PROJ version: 8.2.1  
+- EPSG Registry database version: v10.041 (2021-12-03)  
+- GEOS version: 3.11.2-CAPI-1.17.2  
+- SQLite version: 3.36.0  
+- PDAL version: 2.4.3  
+- SpatiaLite version: 5.0.1  
+- QWT version: 6.1.5  
+- QScintilla2 version: 2.11.6  
+- OS version: KDE Flatpak runtime
+
+## Installation Steps
+
+Follow these steps to install the Inspection Tiles Plugin:
+
+### Step 1: Open QGIS
+
+Launch the QGIS application on your computer.
+
+### Step 2: Go to Plugins
+
+In the upper menu, navigate to `Plugins` and then select `Manage and Install Plugins...`
+
+### Step 3: Install from ZIP
+
+1. In the "Manage and Install Plugins" window, go to the `Install from ZIP` tab.
+2. Download the Inspection Tiles Plugin ZIP file from [this GitHub link](https://github.com/lapig-ufg/inspection-tiles/releases/download/v3.0.0/inspection-tiles.zip).
+3. Click on the `...` button next to the "ZIP file" field to browse your computer and locate the downloaded ZIP file.
+4. Select the ZIP file and click the `Open` button.
+5. Now, click on the `Install Plugin` button to start the installation.
+
+Wait for the installation process to complete. Once done, you should see a message saying that the plugin was successfully installed.
+
+### Step 4: Activate the Plugin
+
+Make sure to activate the Inspection Tiles Plugin by checking its corresponding checkbox in the "Installed" tab of the "Manage and Install Plugins" window.
+
+### Step 5: Verify Installation
+
+Verify that the Inspection Tiles Plugin has been added to your QGIS plugins and is available for use.
 
 ---
 
 ## Getting Started
 
-After installing the plugin, you can access it via `Plugins` > `Global Inspection Tiles` in the QGIS toolbar.
+### First-Time Setup
+
+The first time you open the Inspection Tiles Plugin, a demo configuration will appear. This demo aims to walk you through the various features of the plugin, showcasing its capabilities and functionalities. Follow the guided steps to familiarize yourself with the plugin's user interface and features.
+
+### Understanding the Plugin Environment
+
+After spending some time with the demo, you'll become acquainted with the plugin's operations, workflow, and navigation. This will prepare you for more advanced tasks and features that the plugin offers.
+
+### Creating a New Inspection
+
+Once you're comfortable navigating the plugin and understanding its features, you can begin your work in earnest. To create a new inspection:
+
+1. Locate and click the `New` button within the plugin's interface.
+2. Follow the prompted steps to input necessary information and parameters for your new inspection.
+3. Once configured, proceed with your inspection tasks, using the features and tools you've learned during the demo.
+
+By following these steps, you can easily create new inspections and take full advantage of all the plugin's features.
+
+---
 
 ---
 
