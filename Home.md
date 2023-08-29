@@ -140,6 +140,10 @@ You will need to fill the **Local Config** field with a JSON object like the fol
     ]
 }
 ```
+In this example, we've provided a set of default classes for illustration purposes. However, users are free to define any classes they wish to suit their specific inspection needs.
+
+Feel free to use this improved sentence in your documentation.
+
 #####  Explanation of JSON Fields:
 
 - **bing_maps_key**: As the plugin utilizes Bing services to obtain image dates, you'll need to enter your Bing Maps Key. The demo includes a generic project key, but creating your own is recommended.
