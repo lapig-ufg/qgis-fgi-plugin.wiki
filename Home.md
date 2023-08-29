@@ -90,11 +90,7 @@ After spending some time with the demo, you'll become acquainted with the plugin
 
 ### Creating a New Inspection
 
-#### Introduction
-
 Creating a new inspection is a straightforward process but involves several crucial steps to ensure you gather the most accurate and useful data. Below is a comprehensive guide that will walk you through each step.
-
----
 
 #### Configuration Steps
 
@@ -179,35 +175,9 @@ After completing all the above fields, press the `Init Inspections` button to be
 
 ---
 
-## Features
-
-### Sample Generation for Pastures
-
-- **How to use**: Navigate to `Options` > `Sample Generation`.
-- **Benefits**: Speeds up the mapping process and improves the accuracy of pasture classifications.
-
-### Bing Image Support
-
-- **How to use**: Navigate to `Options` > `Bing Images`.
-- **Benefits**: Expands the available data sources for your mapping project, offering more versatility.
-
-### Customizable Inspection Settings
-
-- **How to use**: Navigate to `Options` > `Customize Settings`.
-- **Benefits**: Allows for a more tailored inspection process, fitting specific project needs and requirements.
-
----
-
 ## Troubleshooting
 
 Please refer to the [GitHub Issues](https://github.com/lapig-ufg/inspection-tiles/issues) section to report problems or see existing solutions.
-
----
-
-## FAQs
-
-- **Q**: _Your frequently asked question here._
-- **A**: _The answer to the frequently asked question._
 
 ---
 
