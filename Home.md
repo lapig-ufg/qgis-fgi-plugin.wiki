@@ -1,6 +1,6 @@
-# Global Inspection Tiles Plugin - User Guide
+# QGIS Fast Grid Inspection (FGI) - User Guide
 
-Welcome to the User Guide for the Global Inspection Tiles Plugin for QGIS. This guide aims to provide you with step-by-step instructions on how to make the most out of this versatile tool.
+Welcome to the User Guide for the QGIS Fast Grid Inspection for QGIS. This guide aims to provide you with step-by-step instructions on how to make the most out of this versatile tool.
 
 ## Table of Contents
 
