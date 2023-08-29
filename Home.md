@@ -55,7 +55,7 @@ In the upper menu, navigate to `Plugins` and then select `Manage and Install Plu
 ### Step 3: Install from ZIP
 
 1. In the "Manage and Install Plugins" window, go to the `Install from ZIP` tab.
-2. Download the FGI Plugin ZIP file from [this GitHub link](https://github.com/lapig-ufg/inspection-tiles/releases/download/v3.0.0/inspection-tiles.zip).
+2. Download the FGI Plugin ZIP file from [this GitHub link](https://github.com/lapig-ufg/qgis-fgi-plugin/releases/download/v3.0.0/qgis-fgi-plugin.zip).
 3. Click on the `...` button next to the "ZIP file" field to browse your computer and locate the downloaded ZIP file.
 4. Select the ZIP file and click the `Open` button.
 5. Now, click on the `Install Plugin` button to start the installation.
