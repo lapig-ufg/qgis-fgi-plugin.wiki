@@ -21,7 +21,7 @@ Before proceeding with the installation, please make sure you have the following
 
 - **QGIS installed on your computer.**  
 
-## Recommended QGIS Version
+### Recommended QGIS Version
 
 For optimal performance and compatibility, we recommend the following software versions:
 
