@@ -63,15 +63,21 @@ In the upper menu, navigate to `Plugins` and then select `Manage and Install Plu
 4. Select the ZIP file and click the `Open` button.
 5. Now, click on the `Install Plugin` button to start the installation.
 
+![Install from ZIP](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/install.png)
+
 Wait for the installation process to complete. Once done, you should see a message saying that the plugin was successfully installed.
 
 ### Step 4: Activate the Plugin
 
 Make sure to activate the FGI Plugin by checking its corresponding checkbox in the "Installed" tab of the "Manage and Install Plugins" window.
 
+![Activate the Plugin](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/activate.png)
+
 ### Step 5: Verify Installation
 
 Verify that the FGI Plugin has been added to your QGIS plugins and is available for use.
+
+![Verify Installation](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/verify_installation.png)
 
 ---
 
@@ -85,6 +91,7 @@ The first time you open the FGI Plugin, a demo configuration will appear. This d
 
 After spending some time with the demo, you'll become acquainted with the plugin's operations, workflow, and navigation. This will prepare you for more advanced tasks and features that the plugin offers.
 
+![Demo](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/demo.png)
 
 ### Creating a New Inspection
 
@@ -168,6 +175,8 @@ Feel free to use this improved sentence in your documentation.
 
 - **Action**: Toggle this config to control the visibility of a button that allows you to import Bing classifications.
 
+![Config](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/config.png)
+
 ---
 
 ## QGIS Fast Grid Inspection (FGI) Tile Classification Process
@@ -189,6 +198,8 @@ Tile classification is conducted in two distinct stages. Follow the steps below 
 - **Completion**: 
   - Click on 'Finish Bing Classification' when done.
 
+![Bing](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/bing.png)
+
 ### 3. Classification on the Google Tile Tab
 
 - **Point Capture**: 
@@ -196,11 +207,16 @@ Tile classification is conducted in two distinct stages. Follow the steps below 
 - **Date Determination**: 
   - Open Google Earth Pro and input the captured point in the search bar to identify the image's date.
   - Input this date into the 'IMAGE DATE' field.
+
+![google_01](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/google_01.png)
+
 - **Classification**: 
   - Post the date confirmation, class options will be made available.
   - Continue the classification in a manner similar to the Bing tab.
 - **Optional Import**: 
   - For those who wish to import classifications from the Bing tab, click on 'Import Bing Classification'.
+
+![google_02](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/google_02.png)
 
 ### 4. Saving
 
