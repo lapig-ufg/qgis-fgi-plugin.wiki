@@ -4,7 +4,7 @@ Welcome to the User Guide for the FGI for QGIS. This guide aims to provide you w
 
 ## Table of Contents
 
-1. [Installation](#installation)
+1. [Installation](#installation-guide-for-fgi-plugin-in-qgis)
 2. [Getting Started](#getting-started)
 3. [Tile Classification Process](#troubleshooting)
 3. [Troubleshooting](#troubleshooting)
