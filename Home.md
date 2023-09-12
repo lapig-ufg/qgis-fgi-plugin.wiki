@@ -167,10 +167,44 @@ Feel free to use this improved sentence in your documentation.
 
 ---
 
-#####  Final Steps
+## QGIS Fast Grid Inspection (FGI) Tile Classification Process
 
-After completing all the above fields, press the `Init Inspections` button to begin your inspections.
+Tile classification is conducted in two distinct stages. Follow the steps below for a seamless classification experience:
 
+### 1. Initialization
+
+- **Tab Activation**: 
+  - Click on 'Init Inspections'. This action enables the 'Bing Tile' and 'Google Tile' tabs.
+
+### 2. Classification on the Bing Tile Tab
+
+- **Date Query**: 
+  - Upon entering the 'Bing Tile' tab, the system automatically fetches the image date using the tile centroid via the Bing API.
+- **Classification**: 
+  - Select the desired class.
+  - Mark the pixels on the tile in accordance with the selected class. Continue this until the entire tile is classified.
+- **Completion**: 
+  - Click on 'Finish Bing Classification' when done.
+
+### 3. Classification on the Google Tile Tab
+
+- **Point Capture**: 
+  - Start by clicking the capture button, and subsequently click on the tile's center.
+- **Date Determination**: 
+  - Open Google Earth Pro and input the captured point in the search bar to identify the image's date.
+  - Input this date into the 'IMAGE DATE' field.
+- **Classification**: 
+  - Post the date confirmation, class options will be made available.
+  - Continue the classification in a manner similar to the Bing tab.
+- **Optional Import**: 
+  - For those who wish to import classifications from the Bing tab, click on 'Import Bing Classification'.
+
+### 4. Saving
+
+- **Finalization**: 
+  - Upon classifying the entire tile, hit the button with the 'save' symbol.
+- **GPKG File**: 
+  - A GPKG file will be generated, housing all the classifications. It's saved in the predefined working directory.
 
 ---
 
