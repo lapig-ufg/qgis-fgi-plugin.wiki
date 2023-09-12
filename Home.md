@@ -6,9 +6,9 @@ Welcome to the User Guide for the FGI for QGIS. This guide aims to provide you w
 
 1. [Installation](#installation-guide-for-fgi-plugin-in-qgis)
 2. [Getting Started](#getting-started)
-3. [Tile Classification Process](#troubleshooting)
-3. [Troubleshooting](#troubleshooting)
-4. [Contribution & Feedback](#contribution--feedback)
+3. [Tile Classification Process](#qgis-fast-grid-inspection-fgi-tile-classification-process)
+4. [Troubleshooting](#troubleshooting)
+5. [Contribution & Feedback](#contribution--feedback)
 
 ---
 
