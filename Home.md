@@ -1,6 +1,8 @@
 # QGIS Fast Grid Inspection (FGI) - User Guide
 
 Welcome to the User Guide for the FGI for QGIS. This guide aims to provide you with step-by-step instructions on how to make the most out of this versatile tool.
+![QGIS Fast Grid Inspection (FGI)](https://github.com/lapig-ufg/qgis-fgi-plugin/blob/main/img/fgi.gif)
+
 
 ## Table of Contents
 
